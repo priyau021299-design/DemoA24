@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-24T14:53:02 IST" name="Suite" finished-at="2026-06-24T14:53:02 IST" duration-ms="70">
+    <groups>
+      <group name="smoke">
+        <method signature="Demo1Test.movieTest()[pri:0, instance:Demo.Demo1Test@55182842]" name="movieTest" class="Demo.Demo1Test"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-06-24T14:53:02 IST" name="Test" finished-at="2026-06-24T14:53:02 IST" duration-ms="70">
+      <class name="Demo.Demo1Test">
+        <test-method signature="movieTest()[pri:0, instance:Demo.Demo1Test@55182842]" started-at="2026-06-24T14:53:02 IST" name="movieTest" finished-at="2026-06-24T14:53:02 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- movieTest -->
+      </class> <!-- Demo.Demo1Test -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
