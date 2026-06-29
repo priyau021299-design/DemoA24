@@ -7,6 +7,7 @@ public class Demo1Test {
 	@Test(groups = "smoke")
 	public void movieTest() {
 		System.out.println("Nemo");
+		System.out.println("titanic");
 	}
 
 }
